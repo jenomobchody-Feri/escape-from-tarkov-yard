@@ -151,4 +151,4 @@ and a missing Visual C++ runtime.
 
 ---
 
-*Escape from Tarkov · Updated 2026-10-26 · Shared under the MIT License*
+*Escape from Tarkov · Updated 2026-11-16 · Shared under the MIT License*
